@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/sahilsahu4102/DSA/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/sahilsahu4102/DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/sahilsahu4102/DSA/tree/master/0268-missing-number) |
+| [0738-monotone-increasing-digits](https://github.com/sahilsahu4102/DSA/tree/master/0738-monotone-increasing-digits) |
 ## Counting
 |  |
 | ------- |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/sahilsahu4102/DSA/tree/master/0011-container-with-most-water) |
 | [0680-valid-palindrome-ii](https://github.com/sahilsahu4102/DSA/tree/master/0680-valid-palindrome-ii) |
+| [0738-monotone-increasing-digits](https://github.com/sahilsahu4102/DSA/tree/master/0738-monotone-increasing-digits) |
 ## Sliding Window
 |  |
 | ------- |
